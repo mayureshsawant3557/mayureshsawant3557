@@ -1,68 +1,132 @@
+<!-- HEADER -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:6d28d9,100:4f46e5&height=220&section=header&text=Mayuresh%20Sawant&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AI%20%26%20Full-Stack%20Development&descAlignY=58" width="100%" alt="Mayuresh Sawant">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+intelligent+software+for+real-world+problems;Software+Intern+(AI+%26+Integration)+at+MSBSVET;FastAPI+%7C+React+%7C+RAG+%7C+Document+Intelligence" alt="Typing introduction">
-<br>
-<img src="https://img.shields.io/badge/B.Tech_Computer_Technology-4c1d95?style=flat-square" alt="B.Tech Computer Technology">
-<img src="https://img.shields.io/badge/Class_of_2027-5b21b6?style=flat-square" alt="Class of 2027">
-<img src="https://img.shields.io/badge/Pune,_India-4338ca?style=flat-square" alt="Pune, India">
-<br><br>
-<a href="https://www.linkedin.com/in/mayuresh-sawant-a271ab423"><img src="https://img.shields.io/badge/LinkedIn-4f46e5?style=for-the-badge" alt="LinkedIn"></a>
-<a href="mailto:mayureshsawant2020@gmail.com"><img src="https://img.shields.io/badge/Email-6d28d9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://github.com/mayureshsawant3557"><img src="https://img.shields.io/badge/GitHub-312e81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<br>
-<img src="https://komarev.com/ghpvc/?username=mayureshsawant3557&color=6d28d9&style=flat-square&label=Profile+views" alt="Profile views">
-<img src="https://img.shields.io/github/followers/mayureshsawant3557?style=flat-square&color=6d28d9&label=Followers" alt="Followers">
-<img src="https://img.shields.io/github/stars/mayureshsawant3557?style=flat-square&color=6d28d9&label=Stars" alt="Stars">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:4c1d95,100:7c3aed&height=230&section=header&text=Mayuresh%20Sawant&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%26%20Full-Stack&descAlignY=60&descSize=18&animation=fadeIn" alt="Mayuresh Sawant" />
+
+<a href="https://github.com/mayureshsawant3557">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&lines=Software+Developer;Applied+AI+%26+Full-Stack+Development;RAG+%7C+MCP+%7C+OCR+%7C+FastAPI;Building+Intelligent+Software;Computer+Technology+Undergraduate+%2727" alt="Typing Animation" />
+</a>
+
+<br/>
+
+![Education](https://img.shields.io/badge/B.Tech-Computer%20Technology-7C3AED?style=flat-square)
+![University](https://img.shields.io/badge/University-RTMSSU-4F46E5?style=flat-square)
+![Graduation](https://img.shields.io/badge/Graduation-2027-6366F1?style=flat-square)
+![CGPA](https://img.shields.io/badge/CGPA-7.37-8B5CF6?style=flat-square)
+![Location](https://img.shields.io/badge/Location-Pune%2C%20India-7C3AED?style=flat-square)
+
+<br/>
+
+<a href="https://mayuresh-profile.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/mayuresh-sawant-a271ab423/">
+  <img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:mayureshsawant2020@gmail.com">
+  <img src="https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/mayureshsawant3557">
+  <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=mayureshsawant3557&label=PROFILE+VIEWS&color=7c3aed&style=flat-square" alt="Profile Views" />
+<a href="https://github.com/mayureshsawant3557?tab=followers">
+  <img src="https://img.shields.io/github/followers/mayureshsawant3557?color=6366f1&style=flat-square&logo=github&label=Followers" alt="Followers" />
+</a>
+<a href="https://github.com/mayureshsawant3557?tab=repositories">
+  <img src="https://img.shields.io/github/stars/mayureshsawant3557?affiliations=OWNER&style=flat-square&color=8b5cf6&logo=github&label=Stars" alt="Stars" />
+</a>
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I am a software developer and final-year Computer Technology undergraduate who builds web applications and puts AI to work inside them. As a Software Intern at MSBSVET, I work on a multilingual assistant and document verification for an admission and registration portal.
+I am a Computer Technology undergraduate at **Ratan Tata Maharashtra State Skills University**, graduating in 2027, and currently working as a **Software Intern (AI & Integration) at MSBSVET**.
 
-- **Software engineering:** REST APIs, frontend-backend integration, testing and troubleshooting
-- **AI and ML:** retrieval-augmented generation, LLM integration and OCR pipelines
-- **Full stack:** React and Tailwind CSS on the front, FastAPI and Node.js behind
-- **Product mindset:** start from the user's workflow, ship a working version, then fix what breaks
+My engineering interests lie at the intersection of software development, applied artificial intelligence, backend systems, and product engineering.
 
-**Open to:** software development, AI engineering and full-stack roles for 2027.
+I have hands-on experience working on:
+
+- Full-stack applications and REST API integrations.
+- Retrieval-Augmented Generation (RAG) systems.
+- Large Language Model integration.
+- Intelligent document processing and OCR.
+- Model Context Protocol (MCP) tools.
+- Cross-platform mobile application development.
+- Augmented reality and interactive applications.
+- Software testing, debugging, and system integration.
+
+I enjoy translating real-world problems into practical software solutions, with an emphasis on maintainability, usability, privacy, and reliable engineering.
+
+### Open To
+
+![Software Development](https://img.shields.io/badge/Software%20Development-7C3AED?style=flat-square)
+![AI Engineering](https://img.shields.io/badge/AI%20Engineering-4F46E5?style=flat-square)
+![Full Stack](https://img.shields.io/badge/Full--Stack%20Development-6366F1?style=flat-square)
+![Backend Development](https://img.shields.io/badge/Backend%20Development-8B5CF6?style=flat-square)
+![Internships](https://img.shields.io/badge/Paid%20Internships-7C3AED?style=flat-square)
+![Graduate Roles](https://img.shields.io/badge/2027%20Graduate%20Roles-4F46E5?style=flat-square)
 
 ---
 
-## Tech Stack
-
-**Languages**
+## Technical Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,cs,dart&theme=dark" alt="Python, JavaScript, C#, Dart and SQL">
+### Programming Languages
 
-</div>
+<img src="https://skillicons.dev/icons?i=python,js,dart,cs,html,css&theme=dark" alt="Programming Languages" />
 
-**Frontend**
+<br/>
 
-<div align="center">
+![SQL](https://img.shields.io/badge/SQL-4F46E5?style=flat-square&logo=postgresql&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,flutter&theme=dark" alt="React, HTML, CSS, Tailwind CSS, Vite, Flutter">
+### Frontend Development
 
-</div>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,figma&theme=dark" alt="Frontend Technologies" />
 
-**Backend and Databases**
+### Backend & Databases
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,dotnet,mysql,sqlite&theme=dark" alt="Backend and Databases" />
 
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,dotnet,mysql,sqlite&theme=dark" alt="FastAPI, Node.js, ASP.NET Core, MySQL, SQLite">
+<br/>
 
-</div>
+![REST APIs](https://img.shields.io/badge/REST%20APIs-7C3AED?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-6366F1?style=flat-square)
+![JSON](https://img.shields.io/badge/JSON-18181B?style=flat-square&logo=json&logoColor=white)
 
-**Cloud, DevOps and Tooling**
+### AI & Document Intelligence
 
-<div align="center">
+![Gemini](https://img.shields.io/badge/Gemini%20API-4F46E5?style=for-the-badge&logo=googlegemini&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-18181B?style=for-the-badge&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
+![PaddleOCR](https://img.shields.io/badge/PaddleOCR-6366F1?style=for-the-badge)
+![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-8B5CF6?style=for-the-badge)
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,git,github,postman,figma,unity&theme=dark" alt="AWS, Google Cloud, Git, GitHub, Postman, Figma, Unity">
+### Mobile & Game Development
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,unity,cs,androidstudio&theme=dark" alt="Mobile and AR Development" />
+
+<br/>
+
+![Riverpod](https://img.shields.io/badge/Riverpod-4F46E5?style=flat-square)
+![GoRouter](https://img.shields.io/badge/GoRouter-6366F1?style=flat-square)
+![AR Foundation](https://img.shields.io/badge/AR%20Foundation-7C3AED?style=flat-square)
+![ARCore](https://img.shields.io/badge/ARCore-8B5CF6?style=flat-square)
+
+### Cloud, DevOps & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,vercel,git,github,postman,vscode,visualstudio&theme=dark" alt="Cloud and Developer Tools" />
+
+<br/>
+
+![Cloud](https://img.shields.io/badge/Cloud-Basic%20Familiarity-6366F1?style=flat-square)
 
 </div>
 
@@ -71,147 +135,301 @@ I am a software developer and final-year Computer Technology undergraduate who b
 ## AI / ML Expertise
 
 | Domain | Proficiency | Details |
-| :--- | :---: | :--- |
-| Retrieval-augmented generation | Internship | ChromaDB vector retrieval with Gemini and LangChain |
-| Conversational AI | Internship | English, Marathi and Hinglish assistant in a portal |
-| Document intelligence | Internship | PaddleOCR extraction and identifier validation in FastAPI |
-| Tool integration | Internship | Read-only MCP tools for portal information |
-| Speech | Internship | Speech-to-text and Indic text-to-speech integration |
-| Generative applications | Project | Meme generation from text or image prompts |
+|:---|:---:|:---|
+| Large Language Models | Applied Experience | Gemini API integration and conversational AI |
+| Retrieval-Augmented Generation | Hands-on | Knowledge retrieval, embeddings, document chunking, and contextual responses |
+| Model Context Protocol | Hands-on | Read-only tools, contextual information retrieval, and backend integration |
+| Vector Databases | Hands-on | ChromaDB and semantic document search |
+| Document Intelligence | Hands-on | PaddleOCR, document extraction, and identifier validation |
+| Conversational AI | Applied Experience | Multilingual assistants and context-aware workflows |
+| Speech Processing | Integration Experience | Speech-to-text and Indic text-to-speech integration |
+| Deep Learning | Foundational | Academic learning and certification |
+| Prompt Engineering | Applied Experience | Structured prompts, contextual grounding, and response optimization |
+| AI System Integration | Applied Experience | Connecting AI services with React and ASP.NET Core applications |
 
 ---
 
 ## Featured Projects
 
-<details>
-<summary><b>Kaushalya AI Assistant</b> · Multilingual assistant for an admission and registration portal.</summary>
-<br>
+<details open>
+<summary><b>Kaushalya AI Assistant — Multilingual AI & Document Intelligence</b></summary>
 
-| Attribute | Details |
-| :--- | :--- |
+<br/>
+
+![Status](https://img.shields.io/badge/Status-Staging-7C3AED?style=flat-square)
+![Category](https://img.shields.io/badge/Category-Professional%20Internship-4F46E5?style=flat-square)
+
+A multilingual AI assistant integrated into an admission and registration portal to simplify information discovery, candidate assistance, and document verification workflows.
+
+| Engineering Aspect | Details |
+|:---|:---|
 | **Stack** | Python, FastAPI, React, Gemini, LangChain, ChromaDB, PaddleOCR, MCP, ASP.NET Core |
-| **Scale** | Internship project, in staging |
-| **Performance** | Working on speech latency and runtime limits |
-| **Security** | Read-only portal tools; internal code is private |
-| **Impact** | Upload and verification flow tested end to end |
-| **Repository** | Private (organization code) |
+| **Scale** | Multi-service AI and document intelligence integration |
+| **Performance** | Retrieval optimization and investigation of speech latency |
+| **Security** | Read-only MCP tools and backend-controlled information retrieval |
+| **Impact** | Simplifies candidate assistance and document verification workflows |
+| **Repository** | Confidential organizational code |
+| **Case Study** | [Explore Project](https://mayuresh-profile.vercel.app/projects/kaushalya-ai-assistant) |
 
-I integrated the assistant into the React portal, built the document verification service and worked on retrieval, navigation help and speech.
+**Engineering Contributions**
+
+- Implemented retrieval-augmented generation using Gemini and ChromaDB.
+- Developed document extraction and verification services using PaddleOCR.
+- Integrated conversational AI with React-based portal workflows.
+- Worked on context-aware navigation and form assistance.
+- Developed read-only MCP tools for portal information retrieval.
+- Integrated multilingual speech recognition and Indic TTS capabilities.
+- Tested frontend-backend communication, APIs, and document processing.
+- Investigated response latency, runtime stability, and conversation state management.
+
+**Core Architecture**
+
+```text
+React Portal
+     |
+ASP.NET Core Integration
+     |
+Python / FastAPI Services
+     |
+     +-- Gemini LLM
+     +-- RAG / ChromaDB
+     +-- PaddleOCR
+     +-- MCP Tools
+     +-- Speech Services
+```
 
 </details>
 
 <details>
-<summary><b>Tender-Setu</b> · Tender discovery and eligibility checks for sellers.</summary>
-<br>
+<summary><b>Tender-Setu — Procurement Intelligence Platform</b></summary>
 
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | React, JavaScript, Vite, Node.js, SQLite |
-| **Scale** | Functional prototype |
-| **Performance** | Not yet benchmarked |
-| **Security** | Separates verified inventory from provisional data |
-| **Impact** | Brings tender details and eligibility into one workflow |
-| **Repository** | Not linked |
+<br/>
 
-Analyses tender PDFs, matches product specifications and recommends tenders. It has no official GeM affiliation and does not submit bids.
+![Status](https://img.shields.io/badge/Status-Functional%20Prototype-7C3AED?style=flat-square)
+![Category](https://img.shields.io/badge/Category-Full--Stack%20Engineering-4F46E5?style=flat-square)
+
+A seller-centric procurement intelligence platform designed to help businesses discover relevant government tenders, analyze tender documents, and evaluate eligibility before applying.
+
+| Engineering Aspect | Details |
+|:---|:---|
+| **Stack** | React, JavaScript, Vite, Node.js, SQLite, REST APIs |
+| **Scale** | Multi-module seller workspace and tender discovery workflow |
+| **Performance** | Structured document processing and reusable matching logic |
+| **Security** | Read-only external attachment retrieval |
+| **Impact** | Helps sellers identify potentially relevant procurement opportunities |
+| **Repository** | [GitHub Profile](https://github.com/mayureshsawant3557?tab=repositories) |
+| **Live Demo** | [Tender-Setu](https://tender-setu-rho.vercel.app/) |
+| **Case Study** | [Explore Project](https://mayuresh-profile.vercel.app/projects/tender-setu) |
+
+**Engineering Contributions**
+
+- Implemented GeM tender discovery and data refresh workflows.
+- Developed tender PDF and external attachment analysis.
+- Created product specification matching and eligibility evaluation logic.
+- Implemented tender recommendation workflows.
+- Developed company profile and product inventory interfaces.
+- Distinguished verified inventory from provisional data.
+- Designed seller-centric application and document management interfaces.
+
+The application is an independent procurement prototype and is not officially affiliated with GeM.
 
 </details>
 
 <details>
-<summary><b>Mirror AI</b> · Privacy-conscious app for goals and habits.</summary>
-<br>
+<summary><b>Mirror AI — Privacy-Focused Personal Improvement Application</b></summary>
 
-| Attribute | Details |
-| :--- | :--- |
+<br/>
+
+![Status](https://img.shields.io/badge/Status-Phase%201%20Prototype-7C3AED?style=flat-square)
+![Category](https://img.shields.io/badge/Category-Mobile%20Product%20Engineering-4F46E5?style=flat-square)
+
+A privacy-conscious mobile application designed to help users compare intentions with actions and build personal improvement habits through manageable, measurable goals.
+
+| Engineering Aspect | Details |
+|:---|:---|
 | **Stack** | Flutter, Dart, Riverpod, GoRouter |
-| **Scale** | Phase 1 functional prototype |
-| **Performance** | Not yet benchmarked |
-| **Security** | Privacy-focused design |
-| **Impact** | Turns intentions into small, trackable goals |
-| **Repository** | Not linked |
+| **Scale** | Modular cross-platform application architecture |
+| **Performance** | Structured application state and responsive interfaces |
+| **Security** | Privacy-focused design and separation of future backend credentials |
+| **Impact** | Provides a structured workflow for personal goal management |
+| **Repository** | Not publicly linked |
+| **Case Study** | [Explore Project](https://mayuresh-profile.vercel.app/projects/mirror-ai) |
 
-Covers onboarding, goal management, progress and themes. AI recommendations and an iOS build are planned, not implemented.
+**Implemented Capabilities**
+
+- Privacy-focused onboarding.
+- Goal creation, editing, categorization, and deletion.
+- Motivation and next-action tracking.
+- Configurable goal schedules.
+- Goal completion and reopening workflows.
+- Persistent light, dark, and system themes.
+- Unsaved-change protection.
+- Loading, empty, and error states.
+
+**Future Roadmap**
+
+- Behavioral pattern analysis.
+- Personalized improvement experiments.
+- AI-powered recommendations.
+- iOS build and validation.
 
 </details>
 
 <details>
-<summary><b>Skybreach AR</b> · Augmented reality drone combat experiment.</summary>
-<br>
+<summary><b>Skybreach AR — Mobile Augmented Reality Game</b></summary>
 
-| Attribute | Details |
-| :--- | :--- |
+<br/>
+
+![Status](https://img.shields.io/badge/Status-Experimental%20Android%20Prototype-7C3AED?style=flat-square)
+![Category](https://img.shields.io/badge/Category-AR%20%26%20Game%20Development-4F46E5?style=flat-square)
+
+An experimental augmented reality game exploring mobile AR, interactive 3D environments, spatial tracking, and real-world drone combat mechanics.
+
+| Engineering Aspect | Details |
+|:---|:---|
 | **Stack** | Unity, C#, AR Foundation, ARCore, URP |
-| **Scale** | Experimental Android prototype |
-| **Performance** | Thermal and rendering limits under investigation |
-| **Security** | Runs on the device camera |
-| **Impact** | Practical exploration of mobile AR |
-| **Repository** | Not linked |
+| **Scale** | Android AR gameplay prototype |
+| **Performance** | Mobile rendering and thermal optimization experiments |
+| **Security** | Local gameplay prototype without account infrastructure |
+| **Impact** | Practical exploration of mobile AR and interactive systems |
+| **Repository** | Not publicly linked |
+| **Case Study** | [Explore Project](https://mayuresh-profile.vercel.app/projects/skybreach-ar) |
 
-Migrated from a web prototype to Unity, built as ARM64 APKs and tested on physical devices.
+**Engineering Contributions**
+
+- Migrated an earlier web-based prototype to Unity.
+- Configured AR Foundation and ARCore.
+- Developed 3D combat drone prefabs.
+- Implemented combat scenes and gameplay mechanics.
+- Worked on gyroscope tracking and touch-based controls.
+- Built Android ARM64 APKs using IL2CPP.
+- Tested the application on physical Android devices.
+- Investigated spatial stability, rendering performance, and device heating.
+
+The project remains experimental, with further gameplay and performance improvements required.
 
 </details>
 
 <details>
-<summary><b>Meme Mind AI</b> · Memes from text or image prompts.</summary>
-<br>
+<summary><b>Meme Mind AI — Generative AI Web Application</b></summary>
 
-| Attribute | Details |
-| :--- | :--- |
+<br/>
+
+![Category](https://img.shields.io/badge/Category-Generative%20AI-7C3AED?style=flat-square)
+![Role](https://img.shields.io/badge/Role-Full--Stack%20Developer-4F46E5?style=flat-square)
+
+An AI-powered meme generation application that enables users to generate, save, and share memes using text or image prompts.
+
+| Engineering Aspect | Details |
+|:---|:---|
 | **Stack** | Python, FastAPI, MySQL, HTML |
-| **Scale** | Project |
-| **Performance** | Not yet benchmarked |
+| **Scale** | User accounts and meme history management |
+| **Performance** | REST-based frontend and backend communication |
 | **Security** | User authentication |
-| **Impact** | Create, save and share memes |
-| **Repository** | Not linked |
+| **Impact** | Simplifies AI-assisted creative content generation |
+| **Repository** | Not publicly linked |
+| **Case Study** | [Explore Project](https://mayuresh-profile.vercel.app/projects/meme-mind-ai) |
 
-I designed the MySQL schema and built the FastAPI endpoints, login, saved history and sharing.
+**Engineering Contributions**
+
+- Developed AI-powered meme generation workflows.
+- Designed MySQL database schemas.
+- Implemented FastAPI REST endpoints.
+- Added user authentication.
+- Implemented saved meme history and sharing functionality.
 
 </details>
 
 <details>
-<summary><b>EcoFinity</b> · Gamified sustainability learning.</summary>
-<br>
+<summary><b>EcoFinity — Gamified Sustainability Learning Platform</b></summary>
 
-| Attribute | Details |
-| :--- | :--- |
+<br/>
+
+![Category](https://img.shields.io/badge/Category-Sustainability%20Technology-7C3AED?style=flat-square)
+![Role](https://img.shields.io/badge/Role-Frontend%20%26%20Backend%20Developer-4F46E5?style=flat-square)
+
+A gamified educational platform that encourages sustainable behavior through environmental challenges, progress tracking, rewards, and competitive leaderboards.
+
+| Engineering Aspect | Details |
+|:---|:---|
 | **Stack** | JavaScript, FastAPI, HTML, CSS, Figma |
-| **Scale** | Project |
-| **Performance** | Not yet benchmarked |
-| **Security** | Not assessed |
-| **Impact** | Challenges and rewards encourage greener habits |
-| **Repository** | Not linked |
+| **Scale** | Challenge, reward, and leaderboard modules |
+| **Performance** | Responsive frontend and REST-based backend |
+| **Security** | Not independently assessed |
+| **Impact** | Encourages engagement with sustainability education |
+| **Repository** | Not publicly linked |
+| **Case Study** | [Explore Project](https://mayuresh-profile.vercel.app/projects/ecofinity) |
 
-I worked on frontend and backend, the progress and leaderboard endpoints and the Figma design.
+**Engineering Contributions**
+
+- Developed responsive frontend interfaces.
+- Implemented FastAPI endpoints for application workflows.
+- Worked on challenge and reward systems.
+- Implemented progress tracking and points-based leaderboards.
+- Designed interfaces and layouts using Figma.
 
 </details>
 
----
+<div align="center">
 
-## Experience
+<a href="https://mayuresh-profile.vercel.app/#projects">
+  <img src="https://img.shields.io/badge/Explore%20All%20Projects-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Projects" />
+</a>
 
-### Software Intern (AI & Integration) · MSBSVET
-**June 2026 – Present** · Remote
-
-Building AI features for an admission and registration portal at the Maharashtra State Board of Skill, Vocational Education and Training.
-
-- Integrated a multilingual AI assistant into the React portal
-- Built FastAPI document verification with PaddleOCR
-- Implemented retrieval with ChromaDB and Gemini
-- Developed read-only MCP tools
-- Tested APIs and workflows and fixed integration issues
-
-`Python` `FastAPI` `React` `RAG` `PaddleOCR` `MCP`
+</div>
 
 ---
 
-## Achievements
+## Professional Experience
+
+### Software Intern — AI & Integration
+
+**Maharashtra State Board of Skill, Vocational Education and Training (MSBSVET)**
+
+`June 2026 — Present`
+
+![Current](https://img.shields.io/badge/Status-Current-7C3AED?style=flat-square)
+![Remote](https://img.shields.io/badge/Work%20Mode-Remote-4F46E5?style=flat-square)
+
+Contributing to the development and integration of intelligent software capabilities within an admission and registration platform.
+
+**Scope of Work**
+
+- Multilingual conversational AI integration.
+- Retrieval-augmented generation and semantic knowledge retrieval.
+- REST API development using Python and FastAPI.
+- OCR-based document extraction and verification.
+- Read-only MCP server and tool development.
+- React frontend and ASP.NET Core backend integration.
+- Context-aware navigation and registration assistance.
+- Speech processing and multilingual voice integration.
+- End-to-end workflow testing and debugging.
+- System integration and runtime reliability improvements.
+
+**Technologies**
+
+![Python](https://img.shields.io/badge/Python-4F46E5?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-7C3AED?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-6366F1?style=flat-square&logo=react&logoColor=white)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-8B5CF6?style=flat-square)
+![OCR](https://img.shields.io/badge/OCR-4F46E5?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-7C3AED?style=flat-square)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-6366F1?style=flat-square&logo=dotnet&logoColor=white)
+
+---
+
+## Achievements & Recognition
 
 <div align="center">
 
 | Recognition | Details |
-| :---: | :---: |
-| **Centre-level Winner** | MSSU Foundation Day Hackathon, Frontend Developer, 2025 |
-| **Participant** | Smart India Hackathon, AI and sustainability solution, 2025 |
+|:---|:---|
+| **Hackathon Winner** | MSSU Foundation Day Hackathon — Centre-level Winner, 2025 |
+| **Smart India Hackathon** | Participant — AI and Sustainability Solution, 2025 |
+| **Academic Achievement** | B.Tech Computer Technology — CGPA 7.37 |
+| **Professional Experience** | Software Internship — AI & Integration, MSBSVET |
+| **Product Engineering** | Projects across AI, procurement, mobile, AR, and sustainability |
 
 </div>
 
@@ -219,21 +437,41 @@ Building AI features for an admission and registration portal at the Maharashtra
 
 ## Certifications
 
-**Certiport IT Specialist**
+### Certiport — IT Specialist
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-5b21b6?style=flat-square) ![Databases](https://img.shields.io/badge/Databases-5b21b6?style=flat-square) ![HTML & CSS](https://img.shields.io/badge/HTML_%26_CSS-5b21b6?style=flat-square)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-Certiport-7C3AED?style=for-the-badge)
 
-**Google Cloud via Simplilearn**
+![Databases](https://img.shields.io/badge/Databases-Certiport-4F46E5?style=for-the-badge)
 
-![Introduction to Generative AI](https://img.shields.io/badge/Introduction_to_Generative_AI-5b21b6?style=flat-square)
+![HTML & CSS](https://img.shields.io/badge/HTML%20%26%20CSS-Certiport-6366F1?style=for-the-badge)
 
-**Microsoft via Simplilearn**
+### Google Cloud
 
-![Prompt Engineering with GitHub Copilot](https://img.shields.io/badge/Prompt_Engineering_with_GitHub_Copilot-5b21b6?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Introduction%20to%20Generative%20AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-**Skillsoft Percipio**
+### Microsoft
 
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-5b21b6?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering%20with%20GitHub%20Copilot-4F46E5?style=for-the-badge&logo=githubcopilot&logoColor=white)
+
+### Skillsoft Percipio
+
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-7C3AED?style=for-the-badge)
+
+---
+
+## Coding Profiles
+
+<div align="center">
+
+<a href="https://github.com/mayureshsawant3557">
+  <img src="https://img.shields.io/badge/GitHub-Developer%20Profile-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+</a>
+
+<br/>
+
+Practicing Python, problem-solving, data structures, algorithms, and independent software development.
+
+</div>
 
 ---
 
@@ -241,9 +479,18 @@ Building AI features for an admission and registration portal at the Maharashtra
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mayureshsawant3557&show_icons=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=818cf8&hide_border=true" height="170" alt="GitHub stats">
-<img src="https://streak-stats.demolab.com?user=mayureshsawant3557&background=0d1117&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&hide_border=true" height="170" alt="Streak">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayureshsawant3557&layout=compact&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=818cf8&hide_border=true" height="170" alt="Top languages">
+<a href="https://github.com/mayureshsawant3557">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mayureshsawant3557&show_icons=true&hide_border=true&bg_color=09090B&title_color=A78BFA&icon_color=8B5CF6&text_color=E4E4E7&ring_color=7C3AED" alt="GitHub Statistics" />
+</a>
+<a href="https://github.com/mayureshsawant3557">
+  <img width="49%" src="https://streak-stats.demolab.com?user=mayureshsawant3557&hide_border=true&background=09090B&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&currStreakNum=E4E4E7&sideNums=E4E4E7&sideLabels=A1A1AA&dates=A1A1AA&stroke=27272A" alt="GitHub Streak" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/mayureshsawant3557?tab=repositories">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayureshsawant3557&layout=compact&hide_border=true&bg_color=09090B&title_color=A78BFA&text_color=E4E4E7&langs_count=8" alt="Most Used Languages" />
+</a>
 
 </div>
 
@@ -253,7 +500,9 @@ Building AI features for an admission and registration portal at the Maharashtra
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=mayureshsawant3557&theme=discord&no-frame=true&column=6&margin-w=8" alt="GitHub trophies">
+<a href="https://github.com/mayureshsawant3557">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=mayureshsawant3557&theme=discord&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=7" alt="GitHub Trophies" />
+</a>
 
 </div>
 
@@ -263,7 +512,9 @@ Building AI features for an admission and registration portal at the Maharashtra
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mayureshsawant3557&bg_color=0d1117&color=c9d1d9&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution graph">
+<a href="https://github.com/mayureshsawant3557">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mayureshsawant3557&bg_color=09090B&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&area_color=7C3AED&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Contribution Activity" />
+</a>
 
 </div>
 
@@ -273,7 +524,11 @@ Building AI features for an admission and registration portal at the Maharashtra
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mayureshsawant3557/mayureshsawant3557/output/github-snake-dark.svg" alt="Contribution snake animation">
+The contribution snake animation requires a GitHub Actions workflow to generate and publish the SVG.
+
+<a href="https://github.com/mayureshsawant3557">
+  <img src="https://img.shields.io/badge/View%20My%20Contributions-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Contributions" />
+</a>
 
 </div>
 
@@ -282,21 +537,73 @@ Building AI features for an admission and registration portal at the Maharashtra
 ## Current Focus
 
 ```yaml
-Learning:  [Deeper RAG design, system design]
-Building:  [Portal AI features, personal portfolio]
-Exploring: [Mobile AR, MCP tooling]
-Open To:   [Software Developer, AI Engineer, Full-Stack Developer]
+developer:
+  name: Mayuresh Sawant
+  location: Pune, Maharashtra, India
+  education: B.Tech Computer Technology
+  graduation: 2027
+
+learning:
+  - Advanced Python
+  - Data Structures and Algorithms
+  - Backend System Design
+  - Large Language Model Applications
+  - Independent Software Development
+
+building:
+  - Applied AI and Document Intelligence Systems
+  - Tender-Setu Procurement Platform
+  - Mirror AI Mobile Application
+  - Personal Developer Portfolio
+
+exploring:
+  - Agentic AI
+  - Model Context Protocol
+  - Retrieval-Augmented Generation
+  - Mobile Application Security
+  - Cloud Architecture
+  - Open Source Engineering
+
+open_to:
+  - Software Developer Roles
+  - Applied AI Engineering Roles
+  - Full-Stack Development
+  - Backend Development
+  - Paid Internships
+  - 2027 Graduate Opportunities
+
+philosophy:
+  - Build practical solutions
+  - Learn continuously
+  - Understand before implementing
+  - Prioritize quality and reliability
 ```
 
 ---
 
-## Connect
+## Connect With Me
 
 <div align="center">
 
-<a href="mailto:mayureshsawant2020@gmail.com"><img src="https://img.shields.io/badge/Gmail-6d28d9?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-<a href="https://www.linkedin.com/in/mayuresh-sawant-a271ab423"><img src="https://img.shields.io/badge/LinkedIn-4f46e5?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://github.com/mayureshsawant3557"><img src="https://img.shields.io/badge/GitHub-312e81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="mailto:mayureshsawant2020@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://www.linkedin.com/in/mayuresh-sawant-a271ab423/">
+  <img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/mayureshsawant3557">
+  <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://mayuresh-profile.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://mayuresh-profile.vercel.app/resume">
+  <img src="https://img.shields.io/badge/Resume-6366F1?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" />
+</a>
+
+<br/><br/>
+
+**Open to meaningful software engineering opportunities, collaborations, and technical discussions.**
 
 </div>
 
@@ -304,8 +611,10 @@ Open To:   [Software Developer, AI Engineer, Full-Stack Developer]
 
 <div align="center">
 
-*Build it, test it, then make it better.*
+<i>"Engineering is not just about writing code. It is about understanding problems and building solutions that matter."</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:6d28d9,100:4c1d95&height=120&section=footer" width="100%" alt="">
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:09090b&height=120&section=footer" alt="Footer" />
 
 </div>
